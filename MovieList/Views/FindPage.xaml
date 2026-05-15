@@ -4,6 +4,6 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="MovieList.Views.FindPage">
     <ContentPage.Content>
-        <ListView VerticalOptions="Fill"/>
+        <ListView x:Name="lstMovies" VerticalOptions="Fill"/>
     </ContentPage.Content>
 </ContentPage>
